@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+/* Counter */
+.counter-container {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.counter-number {
+  color: #007bff;
+}
+
+.counter-buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.counter-buttons button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Product Like */
+.like-container {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.like-button {
+  padding: 8px 15px;
+  border: none;
+  background-color: crimson;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.like-button:hover {
+  background-color: darkred;
+}
+
+.like-count {
+  margin: 10px 0;
+}
